@@ -1,0 +1,105 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-15 02:27:43,551 [    INFO] Validating 70 files
+2026-12-15 02:27:52,782 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:27:52,815 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:27:52,849 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:27:53,109 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:27:53,194 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:27:53,428 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:27:53,443 [    INFO] [1/70] sub-309/sub-309_ses-4threc-100_ophys.nwb: 2 issues
+2026-12-15 02:27:53,518 [    INFO] [2/70] sub-309/sub-309_ses-1strec-0_ophys.nwb: 2 issues
+2026-12-15 02:27:53,523 [    INFO] [3/70] sub-309/sub-309_ses-5threc-0_ophys.nwb: 2 issues
+2026-12-15 02:27:53,532 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:27:53,603 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:27:53,727 [    INFO] [4/70] sub-309/sub-309_ses-10threc-100_ophys.nwb: 2 issues
+2026-12-15 02:27:53,761 [    INFO] [5/70] sub-309/sub-309_ses-6threc-100_ophys.nwb: 2 issues
+2026-12-15 02:27:53,983 [    INFO] [6/70] sub-309/sub-309_ses-7threc-0_ophys.nwb: 2 issues
+2026-12-15 02:27:54,012 [    INFO] [7/70] sub-309/sub-309_ses-9threc-0_ophys.nwb: 2 issues
+2026-12-15 02:27:54,128 [    INFO] [8/70] sub-309/sub-309_ses-2ndrec-100_ophys.nwb: 2 issues
+2026-12-15 02:27:55,556 [    INFO] [9/70] sub-309/sub-309_ses-8threc-100_ophys.nwb: 2 issues
+2026-12-15 02:27:55,666 [    INFO] [10/70] sub-305/sub-305_ses-3rdrec-0_ophys.nwb: 2 issues
+2026-12-15 02:27:56,007 [    INFO] [11/70] sub-309/sub-309_ses-3rdrec-0_ophys.nwb: 2 issues
+2026-12-15 02:27:56,248 [    INFO] [12/70] sub-305/sub-305_ses-4threc-100_ophys.nwb: 2 issues
+2026-12-15 02:27:56,490 [    INFO] [13/70] sub-305/sub-305_ses-1strec-0_ophys.nwb: 2 issues
+2026-12-15 02:27:56,595 [    INFO] [14/70] sub-313/sub-313_ses-8threc-100_ophys.nwb: 1 issue
+2026-12-15 02:27:56,717 [    INFO] [15/70] sub-305/sub-305_ses-2ndrec-100_ophys.nwb: 2 issues
+2026-12-15 02:27:56,811 [    INFO] [16/70] sub-313/sub-313_ses-7threc-0_ophys.nwb: 1 issue
+2026-12-15 02:27:57,712 [    INFO] [17/70] sub-313/sub-313_ses-3rdrec-0_ophys.nwb: 1 issue
+2026-12-15 02:27:58,003 [    INFO] [18/70] sub-313/sub-313_ses-2ndrec-100_ophys.nwb: 1 issue
+2026-12-15 02:27:58,098 [    INFO] [19/70] sub-313/sub-313_ses-9threc-0_ophys.nwb: 1 issue
+2026-12-15 02:27:58,522 [    INFO] [20/70] sub-313/sub-313_ses-10threc-100_ophys.nwb: 1 issue
+2026-12-15 02:27:58,973 [    INFO] [21/70] sub-313/sub-313_ses-4threc-100_ophys.nwb: 1 issue
+2026-12-15 02:27:59,095 [    INFO] [22/70] sub-313/sub-313_ses-6threc-100_ophys.nwb: 1 issue
+2026-12-15 02:27:59,134 [    INFO] [23/70] sub-313/sub-313_ses-1strec-0_ophys.nwb: 1 issue
+2026-12-15 02:27:59,333 [    INFO] [24/70] sub-313/sub-313_ses-5threc-0_ophys.nwb: 1 issue
+2026-12-15 02:27:59,989 [    INFO] [25/70] sub-315/sub-315_ses-3rdrec-0_ophys.nwb: 1 issue
+2026-12-15 02:28:00,163 [    INFO] [26/70] sub-315/sub-315_ses-2ndrec-100_ophys.nwb: 1 issue
+2026-12-15 02:28:00,506 [    INFO] [27/70] sub-315/sub-315_ses-4threc-100_ophys.nwb: 1 issue
+2026-12-15 02:28:01,089 [    INFO] [28/70] sub-314/sub-314_ses-7threc-0_ophys.nwb: 1 issue
+2026-12-15 02:28:01,247 [    INFO] [29/70] sub-315/sub-315_ses-1strec-0_ophys.nwb: 1 issue
+2026-12-15 02:28:01,368 [    INFO] [30/70] sub-314/sub-314_ses-5threc-0_ophys.nwb: 1 issue
+2026-12-15 02:28:01,371 [    INFO] [31/70] sub-314/sub-314_ses-3rdrec-0_ophys.nwb: 1 issue
+2026-12-15 02:28:01,684 [    INFO] [32/70] sub-314/sub-314_ses-6threc-100_ophys.nwb: 1 issue
+2026-12-15 02:28:02,032 [    INFO] [33/70] sub-314/sub-314_ses-1strec-0_ophys.nwb: 1 issue
+2026-12-15 02:28:02,343 [    INFO] [34/70] sub-314/sub-314_ses-9threc-0_ophys.nwb: 1 issue
+2026-12-15 02:28:02,706 [    INFO] [35/70] sub-314/sub-314_ses-4threc-100_ophys.nwb: 1 issue
+2026-12-15 02:28:03,388 [    INFO] [36/70] sub-314/sub-314_ses-10threc-100_ophys.nwb: 1 issue
+2026-12-15 02:28:03,703 [    INFO] [37/70] sub-314/sub-314_ses-8threc-100_ophys.nwb: 1 issue
+2026-12-15 02:28:03,747 [    INFO] [38/70] sub-314/sub-314_ses-2ndrec-100_ophys.nwb: 1 issue
+2026-12-15 02:28:03,931 [    INFO] [39/70] sub-311/sub-311_ses-311-5threc-0_ophys.nwb: 1 issue
+2026-12-15 02:28:04,075 [    INFO] [40/70] sub-311/sub-311_ses-311-9threc-0_ophys.nwb: 1 issue
+2026-12-15 02:28:04,296 [    INFO] [41/70] sub-311/sub-311_ses-311-3rdrec-0_ophys.nwb: 1 issue
+2026-12-15 02:28:04,855 [    INFO] [42/70] sub-311/sub-311_ses-311-7threc-0_ophys.nwb: 1 issue
+2026-12-15 02:28:05,061 [    INFO] [43/70] sub-311/sub-311_ses-311-1strec-0_ophys.nwb: 2 issues
+2026-12-15 02:28:05,447 [    INFO] [44/70] sub-311/sub-311_ses-311-10threc-100_ophys.nwb: 1 issue
+2026-12-15 02:28:05,814 [    INFO] [45/70] sub-311/sub-311_ses-311-2ndrec-100_ophys.nwb: 1 issue
+2026-12-15 02:28:05,937 [    INFO] [46/70] sub-311/sub-311_ses-311-6threc-100_ophys.nwb: 1 issue
+2026-12-15 02:28:06,611 [    INFO] [47/70] sub-311/sub-311_ses-311-4threc-100_ophys.nwb: 1 issue
+2026-12-15 02:28:06,698 [    INFO] [48/70] sub-311/sub-311_ses-311-8threc-100_ophys.nwb: 1 issue
+2026-12-15 02:28:06,723 [    INFO] [49/70] sub-310/sub-310_ses-4threc-100_ophys.nwb: 2 issues
+2026-12-15 02:28:07,016 [    INFO] [50/70] sub-310/sub-310_ses-9threc-0_ophys.nwb: 2 issues
+2026-12-15 02:28:07,646 [    INFO] [51/70] sub-310/sub-310_ses-1strec-0_ophys.nwb: 2 issues
+2026-12-15 02:28:07,796 [    INFO] [52/70] sub-310/sub-310_ses-3rdrec-0_ophys.nwb: 2 issues
+2026-12-15 02:28:08,293 [    INFO] [53/70] sub-310/sub-310_ses-5threc-0_ophys.nwb: 2 issues
+2026-12-15 02:28:08,535 [    INFO] [54/70] sub-310/sub-310_ses-2ndrec-100_ophys.nwb: 2 issues
+2026-12-15 02:28:08,787 [    INFO] [55/70] sub-310/sub-310_ses-8threc-100_ophys.nwb: 2 issues
+2026-12-15 02:28:09,388 [    INFO] [56/70] sub-310/sub-310_ses-10threc-100_ophys.nwb: 2 issues
+2026-12-15 02:28:09,478 [    INFO] [57/70] sub-310/sub-310_ses-7threc-0_ophys.nwb: 2 issues
+2026-12-15 02:28:09,795 [    INFO] [58/70] sub-307/sub-307_ses-1strec-0_ophys.nwb: 2 issues
+2026-12-15 02:28:10,309 [    INFO] [59/70] sub-307/sub-307_ses-2ndrec-100_ophys.nwb: 2 issues
+2026-12-15 02:28:10,327 [    INFO] [60/70] sub-310/sub-310_ses-6threc-100_ophys.nwb: 2 issues
+2026-12-15 02:28:10,677 [    INFO] [61/70] sub-312/sub-312_ses-7threc-0_ophys.nwb: 1 issue
+2026-12-15 02:28:10,975 [    INFO] [62/70] sub-312/sub-312_ses-2ndrec-100_ophys.nwb: 1 issue
+2026-12-15 02:28:11,483 [    INFO] [63/70] sub-312/sub-312_ses-6threc-100_ophys.nwb: 1 issue
+2026-12-15 02:28:11,997 [    INFO] [64/70] sub-312/sub-312_ses-8threc-100_ophys.nwb: 1 issue
+2026-12-15 02:28:12,010 [    INFO] [65/70] sub-312/sub-312_ses-3rdrec-0_ophys.nwb: 1 issue
+2026-12-15 02:28:12,336 [    INFO] [66/70] sub-312/sub-312_ses-5threc-0_ophys.nwb: 1 issue
+2026-12-15 02:28:12,738 [    INFO] [67/70] sub-312/sub-312_ses-4threc-100_ophys.nwb: 1 issue
+2026-12-15 02:28:12,767 [    INFO] [68/70] sub-312/sub-312_ses-1strec-0_ophys.nwb: 1 issue
+2026-12-15 02:28:13,071 [    INFO] [69/70] sub-312/sub-312_ses-9threc-0_ophys.nwb: 1 issue
+2026-12-15 02:28:13,546 [    INFO] [70/70] sub-312/sub-312_ses-10threc-100_ophys.nwb: 1 issue
+2026-12-15 02:28:14,680 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 167
+By severity:
+  ERROR: 27
+  WARNING: 70
+  INFO: 70
+By validator:
+  dandi: 70
+  nwbinspector: 70
+  pynwb: 27
+By standard:
+  DANDI-LAYOUT: 70
+  N/A: 70
+  NWB: 27
+2026-12-15 02:28:14,681 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.27.41Z-3835.log
+2026-12-15 02:28:15,270 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.28.15Z-20547.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
